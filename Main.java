@@ -23,6 +23,61 @@ public class Main {
          System.out.println("You walked towards the kithen.")
 
       }
+
+      public static String getCommand(String prompt) 
+    {
+       System.out.println("\n▶︎▶︎▶︎ " + prompt);
+       Scanner scan = new Scanner(System.in);
+       String command = scan.nextLine().toLowerCase();
+       scan.close();
+       return command;
+
+      }
+      
+      command = getCommand("Do you want to search the DESK (d) or read the NOTE on the table (n)");
+
+      if(command.equals("d"))
+      {
+         System.out.println("You searched the desk and found a gold key");
+
+         command = getCommand("Do you want to take the key(k) or leave it (l)?");
+
+         if (command.equals("k"))
+         {
+            System.out.println("You have unlocked a hidden door!");
+         }
+         
+      }
+      else if (command.equals("l"))
+         {
+            System.out.println("You read the note and found a strange message.");
+
+            command = getCommand("Do you want to follow the clue (C) or ignore it(i)");
+
+            if (command.equals("c"))
+            {
+               System.out.println("The clue led you to a safe behind a picture frame!");
+            }
+            else if (command.equals(i))
+            {
+               System.out.println("You ignored the note and the floor started creaking...");
+            }
+         }
+         if (command.equals("r"))
+         {
+            System.out.println("Do you want to look inside the CABINETS(g) or look in the trash (t)?");
+
+            System.out.println("You opened the Cabinets and found an old flashlight!");
+
+            command = getCommand("Do you want to go to the BASEMENT (b) or go back to the HALLWAY (h)");
+
+             if (command.equals("g"))
+               
+         }
+
+         
+         
+         }
    }
 
    
