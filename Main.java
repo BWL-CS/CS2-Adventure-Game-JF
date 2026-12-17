@@ -23,5 +23,8 @@ public class Main {
          System.out.println("You walked towards the kithen.")
 
       }
+   }
+
+   
 
 }
