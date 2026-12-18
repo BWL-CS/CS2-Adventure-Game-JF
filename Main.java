@@ -100,9 +100,6 @@ public class Main {
          
          
          }
-   }
-
-   
 
 
 public static String getCommand(String prompt) 
@@ -115,4 +112,4 @@ public static String getCommand(String prompt)
 
       }
 
-
+   }
