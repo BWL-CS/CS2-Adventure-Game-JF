@@ -9,7 +9,6 @@ public class Main {
       System.out.println("You are standing in the entrence, there are two hallways on each side of you");
 
       String command = " ";
-   
 
       command = getCommand("Do you want to go to the LEFT hallway to the study(e) or RIGHT towards the kitchen(r)? ");
 
@@ -20,21 +19,13 @@ public class Main {
       }
       else if (command.equals("r"))
       {
-         System.out.println("You walked towards the kithen.")
+         System.out.println("You walked towards the kithen.");
 
       }
 
-      public static String getCommand(String prompt) 
-    {
-       System.out.println("\n▶︎▶︎▶︎ " + prompt);
-       Scanner scan = new Scanner(System.in);
-       String command = scan.nextLine().toLowerCase();
-       scan.close();
-       return command;
-
-      }
+   
       
-      command = getCommand("Do you want to search the DESK (d) or read the NOTE on the table (n)");
+      command = getCommand ("Do you want to search the DESK (d) or read the NOTE on the table (n)");
 
       if(command.equals("d"))
       {
@@ -48,7 +39,7 @@ public class Main {
          }
          
       }
-      else if (command.equals("l"))
+      else if (command.equals("n"))
          {
             System.out.println("You read the note and found a strange message.");
 
@@ -58,7 +49,7 @@ public class Main {
             {
                System.out.println("The clue led you to a safe behind a picture frame!");
             }
-            else if (command.equals(i))
+            else if (command.equals("i"))
             {
                System.out.println("You ignored the note and the floor started creaking...");
             }
@@ -71,6 +62,22 @@ public class Main {
           {
              System.out.println("You opened the Cabinets and found an old flashlight!");
           }
+          else if (command.equals("t"))
+          {
+            System.out.println("You searched the trash and found an envelope! ");
+
+            command = getCommand("Do you KEEP the envelope(p) or throw it away(w)");
+
+            if (command.equals("p"));
+            {
+               System.out.println("You kept the envelope and found a key inside!");
+               System.out.println("You used the key to escape the mainsion!");
+            }
+            else 
+               {
+                  System.out.println("You threw away the photo and a clown started chasing you.");
+               }
+          }
 
             command = getCommand("Do you want to go to the BASEMENT (b) or go back to the HALLWAY (h)");
 
@@ -81,10 +88,10 @@ public class Main {
                   System.out.println("An old TV turned on and a voice wispered 'Now your here you'll never leave"); 
                }
                else 
-                  {
-                     System.out.println("You went back to the hallway and escaped through the front door.");
-                     System.out.println("Congrats, you win!");
-                  }
+                {
+                   System.out.println("You went back to the hallway and escaped through the front door.");
+                   System.out.println("Congrats, you win!");
+                }
              
                
          }
@@ -97,3 +104,14 @@ public class Main {
    
 
 }
+public static String getCommand(String prompt) 
+    {
+       System.out.println("\n▶︎▶︎▶︎ " + prompt);
+       Scanner scan = new Scanner(System.in);
+       String command = scan.nextLine().toLowerCase();
+       scan.close();
+       return command;
+
+      }
+
+
