@@ -68,12 +68,13 @@ public class Main {
 
             command = getCommand("Do you KEEP the envelope(p) or throw it away(w)");
 
-            if (command.equals("p"));
+            if (command.equals("p"))
             {
                System.out.println("You kept the envelope and found a key inside!");
                System.out.println("You used the key to escape the mainsion!");
             }
             else 
+             
                {
                   System.out.println("You threw away the photo and a clown started chasing you.");
                }
@@ -83,11 +84,11 @@ public class Main {
 
           
              if (command.equals("b"))
-               {
+                {
                   System.out.println("You went to explore the basement");
                   System.out.println("An old TV turned on and a voice wispered 'Now your here you'll never leave"); 
-               }
-               else 
+                }
+            else 
                 {
                    System.out.println("You went back to the hallway and escaped through the front door.");
                    System.out.println("Congrats, you win!");
@@ -103,7 +104,7 @@ public class Main {
 
    
 
-}
+
 public static String getCommand(String prompt) 
     {
        System.out.println("\n▶︎▶︎▶︎ " + prompt);
