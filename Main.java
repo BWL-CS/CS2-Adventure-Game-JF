@@ -67,11 +67,25 @@ public class Main {
          {
             System.out.println("Do you want to look inside the CABINETS(g) or look in the trash (t)?");
 
-            System.out.println("You opened the Cabinets and found an old flashlight!");
+         if (command.equals("g"))
+          {
+             System.out.println("You opened the Cabinets and found an old flashlight!");
+          }
 
             command = getCommand("Do you want to go to the BASEMENT (b) or go back to the HALLWAY (h)");
 
-             if (command.equals("g"))
+          
+             if (command.equals("b"))
+               {
+                  System.out.println("You went to explore the basement");
+                  System.out.println("An old TV turned on and a voice wispered 'Now your here you'll never leave"); 
+               }
+               else 
+                  {
+                     System.out.println("You went back to the hallway and escaped through the front door.");
+                     System.out.println("Congrats, you win!");
+                  }
+             
                
          }
 
